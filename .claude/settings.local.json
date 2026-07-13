@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p app lib components)",
+      "Bash(npm -v)",
+      "Bash(npm install *)"
+    ]
+  }
+}
